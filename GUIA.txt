@@ -1,0 +1,7 @@
+DANI TXOBO — LOJA WEB + PREPARAÇÃO ANDROID
+1. Instala Node.js 18+, abre terminal nesta pasta e executa npm install.
+2. Define ADMIN_PASSWORD com uma senha forte.
+3. Executa npm start e abre http://localhost:3000.
+4. Para PWA, publicar em HTTPS e instalar pelo Chrome Android.
+5. Para APK: npx cap add android; npx cap sync android; npx cap open android. Android Studio > Build APK.
+Este ZIP não é APK compilado nem site publicado. Pagamentos ainda não ligados a APIs; confirmar manualmente no extrato. Antes de produção, usar base de dados, HTTPS, backups e autenticação segura. Não pedir senhas Free Fire; usar UID e fornecedor autorizado.
